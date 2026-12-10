@@ -1,0 +1,35 @@
+++ dirname run.sh
++ cd .
++ lean=/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ shasum -a 256 Model.lean corrected/Model.lean
+a51cb6b8d6006cc48e40d3bce4276b8fe3d36a3761c7d86d4326c20fa31d95f4  Model.lean
+208e877ddf3faa400cc9a4e466087bd8f576c57d22d4e8c9b13bee9d0a540a45  corrected/Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Witness.lean
+'both' does not depend on any axioms
+'firstAloneApproved' does not depend on any axioms
+'secondAloneApproved' does not depend on any axioms
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean SourceCheck.lean
+SourceCheck.lean:5:26: error: tactic 'rfl' failed, the left-hand side
+  approved false true
+is not definitionally equal to the right-hand side
+  false && true
+case false.true
+⊢ approved false true = (false && true)
+SourceCheck.lean:5:26: error: tactic 'rfl' failed, the left-hand side
+  approved true false
+is not definitionally equal to the right-hand side
+  true && false
+case true.false
+⊢ approved true false = (true && false)
++ echo 'Original source check exited 1'
+Original source check exited 1
++ cmp SourceCheck.lean corrected/SourceCheck.lean
++ cd corrected
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean SourceCheck.lean

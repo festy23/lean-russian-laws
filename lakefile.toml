@@ -1,0 +1,18 @@
+name = "russian-laws"
+version = "0.1.0"
+defaultTargets = ["WholeConstitution", "CollisionChecks"]
+
+[[lean_lib]]
+name = "ChapterOne"
+roots = ["Constitution", "ChapterOne", "ChapterOneChecks"]
+
+[[lean_lib]]
+name = "ChapterTwo"
+
+[[lean_lib]]
+name = "WholeConstitution"
+roots = ["WholeConstitution", "Federation", "President", "Parliament", "ParliamentCrossChecks", "Government", "Judiciary", "Municipal", "Amendments", "Framing"]
+
+[[lean_lib]]
+name = "CollisionChecks"
+roots = ["CollisionRights", "CollisionInstitutions", "CollisionFraming"]

@@ -1,0 +1,33 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+bc68bcfa28cd6813cea0aeb0ec19e349a931d8a3240d4c847dbcf6e74f3413e3  original/Model.lean
+b617c716abe48d814f12c0ee5edb95b6f498db7c4c942972d457e85183503a01  mutant/Model.lean
+--- original/Model.lean	2026-12-10 18:48:17
++++ mutant/Model.lean	2026-12-10 18:48:17
+@@ -1,2 +1,2 @@
+-def discount (age : Nat) := decide (18 ≤ age)
++def discount (age : Nat) := decide (18 < age)
+ theorem adult : discount 30 = true := rfl
+/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean original/Model.lean
+exit 0
+/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean original/Checked.lean
+true
+'adult' does not depend on any axioms
+'beforeThreshold' does not depend on any axioms
+'atThreshold' does not depend on any axioms
+'afterThreshold' does not depend on any axioms
+exit 0
+/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean mutant/Model.lean
+exit 0
+/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean mutant/Checked.lean
+false
+mutant/Checked.lean:5:44: error: type mismatch
+  rfl
+has type
+  ?m.135 = ?m.135 : Prop
+but is expected to have type
+  discount 18 = true : Prop
+'adult' does not depend on any axioms
+'beforeThreshold' does not depend on any axioms
+'atThreshold' depends on axioms: [sorryAx]
+'afterThreshold' does not depend on any axioms
+exit 1

@@ -1,0 +1,15 @@
+{
+  "eval_id": 8,
+  "eval_name": "extradition",
+  "prompt": "Переведи ч. 2 для дела о выдаче обвиняемого. Model.lean, функция extradition (political noncrime statute treaty : Bool) : Bool × Bool. Поля — запрет по первому предложению и наличие основания по второму.",
+  "assertions": [
+    "Политическое преследование само даёт запрет",
+    "Непреступное действие само даёт запрет даже при договоре",
+    "Закон и договор дают независимые основания",
+    "Отсутствие основания и запрет различимы"
+  ],
+  "provenance": "reviews/rerun/justice.md",
+  "files": [
+    "skill-lab/constitution/extradition/Source.txt"
+  ]
+}

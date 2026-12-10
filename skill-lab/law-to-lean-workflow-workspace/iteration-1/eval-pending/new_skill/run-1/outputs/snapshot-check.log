@@ -1,0 +1,4 @@
+cea11f4a48c7375655ec74ae41a5f4c67ffd3b49317c84f29d51d41b2a143e20  snapshot/Source.txt
+5a88b28dea14a24de320a1f1eb8384054f1aec8b5d7db825e52f60a2e0b62b4f  snapshot/Model.lean
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+lean snapshot/Model.lean exit=0

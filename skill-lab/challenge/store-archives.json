@@ -1,0 +1,30 @@
+{
+  "law-to-lean": {
+    "version": "1.0.0",
+    "sha256": "ce9c3f46fa6caf7008335ff67a178810e37f9b8e476b2c562297a6b97fb9bee0",
+    "files": [
+      "law-to-lean/SKILL.md",
+      "law-to-lean/version.json",
+      "law-to-lean/README.md"
+    ]
+  },
+  "lean-law-review": {
+    "version": "1.0.0",
+    "sha256": "46819addaf5221c2ccb5cb2cc7b47f6991171a9521c428a34b87c6bd639e104f",
+    "files": [
+      "lean-law-review/references/findings.md",
+      "lean-law-review/SKILL.md",
+      "lean-law-review/version.json",
+      "lean-law-review/README.md"
+    ]
+  },
+  "law-to-lean-workflow": {
+    "version": "1.0.0",
+    "sha256": "289515900ceb4c5ba63723236e5bf17041333203ddd215f8fadde493028f847e",
+    "files": [
+      "law-to-lean-workflow/SKILL.md",
+      "law-to-lean-workflow/version.json",
+      "law-to-lean-workflow/README.md"
+    ]
+  }
+}

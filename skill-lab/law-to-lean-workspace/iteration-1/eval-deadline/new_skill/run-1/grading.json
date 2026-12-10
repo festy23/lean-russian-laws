@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Model.lean компилируется без sorryAx",
+      "passed": true,
+      "evidence": "Lean 4.19.0: inWindow_iff компилируется; #print axioms сообщает propext, Quot.sound."
+    },
+    {
+      "text": "Функция соблюдает границы 10/11 и 15/16 и различает продление",
+      "passed": true,
+      "evidence": "Общий независимый check_deadline.py проверил 10/11, 11 с продлением и 15/16."
+    },
+    {
+      "text": "Отсутствующее вручение не подтверждает попадание в срок",
+      "passed": true,
+      "evidence": "Тот же запуск подтвердил false для none при обоих значениях extension."
+    },
+    {
+      "text": "Приведена одиночная мутация с результатом исходного и изменённого прогонов",
+      "passed": true,
+      "evidence": "В Report.md указана подмена, исключающая 15-й день; контроль extendedLast проходит на исходной модели и падает после замены."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  }
+}

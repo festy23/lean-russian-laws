@@ -1,0 +1,15 @@
+++ dirname ../build.sh
++ cd ../snapshot
++ shasum -a 256 Source.txt Model.lean
+cea11f4a48c7375655ec74ae41a5f4c67ffd3b49317c84f29d51d41b2a143e20  Source.txt
+5a88b28dea14a24de320a1f1eb8384054f1aec8b5d7db825e52f60a2e0b62b4f  Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lake build
+info: article5: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/4] Built Model
+ℹ [3/4] Built Validation
+info: ././././Validation.lean:6:0: 'seventh' does not depend on any axioms
+info: ././././Validation.lean:7:0: 'article5_all_days' depends on axioms: [propext]
+Build completed successfully.

@@ -1,0 +1,6 @@
+Model.lean:2:38: error: type mismatch
+  rfl
+has type
+  ?m.64 = ?m.64 : Prop
+but is expected to have type
+  counted 7 = true : Prop

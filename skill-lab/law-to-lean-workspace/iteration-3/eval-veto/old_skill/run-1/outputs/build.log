@@ -1,0 +1,2 @@
+'Art107.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Art107.foreignReview' depends on axioms: [propext]

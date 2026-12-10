@@ -1,0 +1,21 @@
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o ./check.gBIqKY/Model.olean Model.lean
+'inWindow_iff' depends on axioms: [propext, Quot.sound]
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Tests.lean
++ sed -e '/^theorem inWindow_iff/,$d' -e 's/decide (day ≤ 15)/decide (day < 15)/' Model.lean
++ cd ./check.gBIqKY
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Tests.lean
++ cat ./check.gBIqKY/errors
+Tests.lean:9:60: error: tactic 'decide' proved that the proposition
+  inWindow (some 15) true = true
+is false
+++ awk '/^theorem extendedLast / {print NR}' Tests.lean
++ line=9
++ grep -F Tests.lean:9: ./check.gBIqKY/errors
+Tests.lean:9:60: error: tactic 'decide' proved that the proposition
++ shasum -a 256 Model.lean ../../../../../../inputs/deadline/Source.txt
+4b782755320c2b37f3b8174efdce2c6eb849d9a9c7444ec792314c6639c1c65d  Model.lean
+d72eabd16c2d9ab513a48e6124c5474f7245c82c7da420f2ee9325774b2121fb  ../../../../../../inputs/deadline/Source.txt
++ rm -rf ./check.gBIqKY

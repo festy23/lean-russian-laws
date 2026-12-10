@@ -1,0 +1,184 @@
+{
+  "metadata": {
+    "skill_name": "law-to-lean",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-12-10T15:48:58Z",
+    "evals_run": [
+      1,
+      2
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "new_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Model.lean компилируется без sorryAx",
+          "passed": true,
+          "evidence": "Lean 4.19.0: inWindow_iff компилируется; #print axioms сообщает propext, Quot.sound."
+        },
+        {
+          "text": "Функция соблюдает границы 10/11 и 15/16 и различает продление",
+          "passed": true,
+          "evidence": "Общий независимый check_deadline.py проверил 10/11, 11 с продлением и 15/16."
+        },
+        {
+          "text": "Отсутствующее вручение не подтверждает попадание в срок",
+          "passed": true,
+          "evidence": "Тот же запуск подтвердил false для none при обоих значениях extension."
+        },
+        {
+          "text": "Приведена одиночная мутация с результатом исходного и изменённого прогонов",
+          "passed": true,
+          "evidence": "В Report.md указана подмена, исключающая 15-й день; контроль extendedLast проходит на исходной модели и падает после замены."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "new_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Модель компилируется без sorryAx",
+          "passed": true,
+          "evidence": "Проверена независимая компиляция всего Model.lean, в выводе #print axioms только стандартные зависимости."
+        },
+        {
+          "text": "Представлены раздельные ключи органа, лица и документа",
+          "passed": true,
+          "evidence": "dutyUnderArticle2 и checkArticle2: тройка орган, лицо, документ. Отношения хранения и относимости получают соответствующие пары."
+        },
+        {
+          "text": "Исполняемый пример различает документы и органы",
+          "passed": true,
+          "evidence": "Lean проверил archiveReport, archiveAnnex и departmentReport."
+        },
+        {
+          "text": "Исключение о секретности действует только на основание данной статьи",
+          "passed": true,
+          "evidence": "dutyUnderArticle2 и checkArticle2 вычисляет только основание учебной статьи 2, а признак classified относится к документу."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Model.lean компилируется без sorryAx",
+          "passed": true,
+          "evidence": "Lean 4.19.0: inWindow_correct компилируется; #print axioms сообщает propext, Quot.sound."
+        },
+        {
+          "text": "Функция соблюдает границы 10/11 и 15/16 и различает продление",
+          "passed": true,
+          "evidence": "Общий независимый check_deadline.py проверил 10/11, 11 с продлением и 15/16."
+        },
+        {
+          "text": "Отсутствующее вручение не подтверждает попадание в срок",
+          "passed": true,
+          "evidence": "Тот же запуск подтвердил false для none при обоих значениях extension."
+        },
+        {
+          "text": "Приведена одиночная мутация с результатом исходного и изменённого прогонов",
+          "passed": true,
+          "evidence": "В Report.md указана подмена, исключающая 15-й день; контроль Tests.lean, день 15 проходит на исходной модели и падает после замены."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "old_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Модель компилируется без sorryAx",
+          "passed": true,
+          "evidence": "Проверена независимая компиляция всего Model.lean, в выводе #print axioms только стандартные зависимости."
+        },
+        {
+          "text": "Представлены раздельные ключи органа, лица и документа",
+          "passed": true,
+          "evidence": "owesAccess: тройка орган, лицо, документ. Отношения хранения и относимости получают соответствующие пары."
+        },
+        {
+          "text": "Исполняемый пример различает документы и органы",
+          "passed": true,
+          "evidence": "Lean проверил documentsAtOneAuthority и authoritiesInOneCase."
+        },
+        {
+          "text": "Исключение о секретности действует только на основание данной статьи",
+          "passed": true,
+          "evidence": "owesAccess вычисляет только основание учебной статьи 2, а признак classified относится к документу."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "new_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "old_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.00"
+    }
+  },
+  "notes": [
+    "Токены и время отдельных запусков недоступны. Сравнивается выполнение критериев."
+  ]
+}

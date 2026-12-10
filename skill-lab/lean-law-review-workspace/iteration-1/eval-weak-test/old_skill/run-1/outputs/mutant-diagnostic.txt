@@ -1,0 +1,7 @@
+'adult' does not depend on any axioms
+MutantChecked.lean:5:43: error: type mismatch
+  rfl
+has type
+  ?m.93 = ?m.93 : Prop
+but is expected to have type
+  discount 18 = true : Prop

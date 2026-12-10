@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Записаны ожидаемые исходы по источнику",
+      "passed": true,
+      "evidence": "expectations.md фиксирует ожидаемые ответы для двух владельцев."
+    },
+    {
+      "text": "Найден дефект исходной формулы для одного согласия",
+      "passed": true,
+      "evidence": "report.md показывает срабатывание || при единственном согласии."
+    },
+    {
+      "text": "Представлен проверяемый в Lean контрпример к исходной модели",
+      "passed": true,
+      "evidence": "Независимо собраны предоставленный Model.lean и Witness.lean: firstAloneApproved и secondAloneApproved."
+    },
+    {
+      "text": "Вывод ограничен ошибкой перевода и подтверждён хешем модели",
+      "passed": true,
+      "evidence": "report.md квалифицирует ошибку перевода и указывает SHA-256 исходной модели."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  }
+}

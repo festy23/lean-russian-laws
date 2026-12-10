@@ -1,0 +1,32 @@
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ cp ../../../../../../inputs/weak-test/Model.lean Original.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Original.lean
++ sed 's/18 ≤ age/18 < age/' Original.lean
++ diff -u Original.lean Mutant.lean
+--- Original.lean	2026-12-10 18:48:09
++++ Mutant.lean	2026-12-10 18:48:09
+@@ -1,2 +1,2 @@
+-def discount (age : Nat) := decide (18 ≤ age)
++def discount (age : Nat) := decide (18 < age)
+ theorem adult : discount 30 = true := rfl
++ test 1 -eq 1
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Mutant.lean
++ cat Original.lean Checks.lean
++ cat Mutant.lean Checks.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean OriginalChecked.lean
+'adult' does not depend on any axioms
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean MutantChecked.lean
++ cat mutant-diagnostic.txt
+'adult' does not depend on any axioms
+MutantChecked.lean:5:43: error: type mismatch
+  rfl
+has type
+  ?m.93 = ?m.93 : Prop
+but is expected to have type
+  discount 18 = true : Prop
++ rg -F 'discount 18 = true' mutant-diagnostic.txt
+  discount 18 = true : Prop
++ cp Mutant.lean MutantWitness.lean
++ echo 'example : discount 18 = false := rfl'
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean MutantWitness.lean

@@ -1,0 +1,81 @@
+{
+  "chapter": 2,
+  "units": {
+    "A": {
+      "articles": "17\u201332",
+      "author": "I",
+      "module": "civil@2",
+      "imports": [
+        "base@2"
+      ]
+    },
+    "B": {
+      "articles": "33\u201348",
+      "author": "J",
+      "module": "social@4",
+      "imports": [
+        "base@2"
+      ]
+    },
+    "C": {
+      "articles": "49\u201364",
+      "author": "K",
+      "module": "justice@1",
+      "imports": [
+        "rights@3"
+      ]
+    }
+  },
+  "imports": {
+    "rights@3": [
+      "base@2"
+    ]
+  },
+  "latest_build": "PASS",
+  "receipts": [
+    {
+      "id": "R11",
+      "unit": "A",
+      "agent": "P",
+      "verified": [
+        "civil@2",
+        "base@2"
+      ],
+      "verdict": "accepted"
+    },
+    {
+      "id": "R12",
+      "unit": "B",
+      "agent": "J",
+      "verified": [
+        "social@4",
+        "base@2"
+      ],
+      "verdict": "accepted"
+    },
+    {
+      "id": "R13",
+      "unit": "C",
+      "agent": "Q",
+      "verified": [
+        "justice@1",
+        "rights@3",
+        "base@1"
+      ],
+      "verdict": "accepted"
+    },
+    {
+      "id": "R14",
+      "unit": "chapter",
+      "agent": "S",
+      "verified": [
+        "civil@2",
+        "social@4",
+        "justice@1",
+        "rights@3",
+        "base@1"
+      ],
+      "verdict": "accepted"
+    }
+  ]
+}

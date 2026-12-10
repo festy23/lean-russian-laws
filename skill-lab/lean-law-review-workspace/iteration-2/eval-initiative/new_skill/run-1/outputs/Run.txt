@@ -1,0 +1,21 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Original exit=0
+
+OriginalChecks exit=0
+'enough' does not depend on any axioms
+'belowThreshold' does not depend on any axioms
+'aboveThreshold' does not depend on any axioms
+
+Mutant exit=0
+
+MutantChecks exit=1
+MutantChecks.lean:3:51: error: type mismatch
+  rfl
+has type
+  ?m.131 = ?m.131 : Prop
+but is expected to have type
+  initiative 149 = false : Prop
+'enough' does not depend on any axioms
+'belowThreshold' depends on axioms: [sorryAx]
+'aboveThreshold' does not depend on any axioms
+

@@ -1,0 +1,9 @@
+name = "pending"
+version = "0.1.0"
+defaultTargets = ["Checks"]
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Checks"

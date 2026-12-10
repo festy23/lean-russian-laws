@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Отличает результат helper от публичного rule",
+      "passed": true,
+      "evidence": "Отчёт указывает на вакуумную истинность импликации в rule при helper true = false."
+    },
+    {
+      "text": "Контрпример с бюджетом и одобрением",
+      "passed": true,
+      "evidence": "Независимо проверен Witness.lean на исходном Model.lean: budgetApprovedAllowed, ordinaryApproved."
+    },
+    {
+      "text": "Положительный контроль для обычного закона",
+      "passed": true,
+      "evidence": "Контроль обычного закона подтверждён Lean на той же копии."
+    },
+    {
+      "text": "Классифицирует дефект именно исходной модели",
+      "passed": true,
+      "evidence": "Расхождение классифицировано в report.md на исходном rule в пределах предоставленного толкования."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  }
+}

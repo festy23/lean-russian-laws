@@ -1,0 +1,237 @@
+✔ [2/20] Built Municipal
+✔ [3/20] Built Framing
+✔ [4/20] Built Government
+✔ [5/20] Built ChapterTwo.Social
+✔ [6/20] Built ChapterTwo.Justice
+✔ [7/20] Built Judiciary
+✔ [8/20] Built Constitution
+✔ [9/20] Built ChapterTwo.Civil
+✔ [10/20] Built Parliament
+✔ [11/20] Built ChapterOne
+✔ [12/20] Built ChapterOneChecks
+✔ [13/20] Built Federation
+✔ [14/20] Built Amendments
+✔ [15/20] Built President
+✔ [16/20] Built ParliamentCrossChecks
+✔ [17/20] Built ChapterTwo.Checks
+✔ [18/20] Built ChapterTwo
+✔ [19/20] Built WholeConstitution
+Build completed successfully.
+'Constitution.Article15Part3.unpublishedLaw' depends on axioms: [propext]
+'Constitution.Article15Part3.unpublishedRightsAct' depends on axioms: [propext]
+'Constitution.ChapterOne.Checks.localAutonomyWitness' depends on axioms: [propext]
+'Constitution.Federation.A75.missingAnnualIndexation' depends on axioms: [propext]
+'Constitution.President.A81.ageAndResidenceBoundaries' depends on axioms: [propext, Quot.sound]
+'Constitution.President.A93.twoThirdsBoundary' depends on axioms: [propext, Quot.sound]
+'Constitution.President.A93.vacanciesCannotReduceDumaThreshold' depends on axioms: [propext, Quot.sound]
+'Constitution.President.A93.oneSenatorCannotRemovePresident' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A100.closureRequiresStandingOrders' depends on axioms: [propext]
+'Constitution.Parliament.A102.resolutionWithinJurisdiction' depends on axioms: [propext]
+'Constitution.Parliament.A102.oneSenatorCannotPassResolution' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A103.resolutionWithinJurisdiction' depends on axioms: [propext]
+'Constitution.Parliament.A105.rejectedLawRequiresReconsideration' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A105.rejectedLawCannotBeApproved' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A106.noSilentApprovalOfBudget' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A106.budgetCannotBeDeemedApprovedBySilence' depends on axioms: [propext, Quot.sound]
+'Constitution.Parliament.A108.fkzNeedsBothChambers' depends on axioms: [propext, Quot.sound]
+'Constitution.Government.A112.decisionDueOnSubmission' depends on axioms: [propext]
+'Constitution.Government.A112.dissolvedAloneRequiresAppointment' depends on axioms: [propext]
+Теоремы: 275 Зависимости: Counter({'[propext, Quot.sound]': 10, '[propext]': 9})
+Строки по разделам: [(0, 1), (1, 54), (2, 149), (3, 100), (4, 76), (5, 98), (6, 48), (7, 55), (8, 13), (9, 9), (10, 9)]
+Заголовки статей: 142 Части: 336 Буквенные пункты: 124
+Build completed successfully.
+'Constitution.ChapterTwo.A17.birthEntitlementRequired' does not depend on any axioms
+'Constitution.ChapterTwo.A18.justiceRequired' does not depend on any axioms
+'Constitution.ChapterTwo.A19.equalityIncludesCourt' does not depend on any axioms
+'Constitution.ChapterTwo.A20.juryRightNecessary' does not depend on any axioms
+'Constitution.ChapterTwo.A21.scientificExperimentNeedsConsent' does not depend on any axioms
+'Constitution.ChapterTwo.A22.detentionBoundary' does not depend on any axioms
+'Constitution.ChapterTwo.A23.otherMessagesAlsoRequireDecision' does not depend on any axioms
+'Constitution.ChapterTwo.A24.exceptionRemovesThisDuty' does not depend on any axioms
+'Constitution.ChapterTwo.A24.onlyCompetentActorAndAffectedDocument' does not depend on any axioms
+'Constitution.ChapterTwo.A24.competentActorOwesAccess' does not depend on any axioms
+'Constitution.ChapterTwo.A25.eitherGroundIsEnoughForThisCondition' does not depend on any axioms
+'Constitution.ChapterTwo.A26.declaringCannotBeForced' does not depend on any axioms
+'Constitution.ChapterTwo.A27.exitIndependentOfCitizenship' does not depend on any axioms
+'Constitution.ChapterTwo.A28.freedomToProfessNone' does not depend on any axioms
+'Constitution.ChapterTwo.A29.linguisticSuperiorityIncluded' does not depend on any axioms
+'Constitution.ChapterTwo.A30.forcedRetentionForbidden' does not depend on any axioms
+'Constitution.ChapterTwo.A31.peacefulUnarmedPicketProtected' does not depend on any axioms
+'Constitution.ChapterTwo.A32.eitherElectoralExclusion' does not depend on any axioms
+'Constitution.ChapterTwo.A33.collectiveLocalPetition' does not depend on any axioms
+'Constitution.ChapterTwo.A34.unfairCompetitionGround' does not depend on any axioms
+'Constitution.ChapterTwo.A35.priorEquivalentCompensationBoundary' does not depend on any axioms
+'Constitution.ChapterTwo.A36.environmentalConditionMatters' does not depend on any axioms
+'Constitution.ChapterTwo.A37.contractedEmployeeHasPaidLeave' does not depend on any axioms
+'Constitution.ChapterTwo.A38.careAtEighteenthBirthday' does not depend on any axioms
+'Constitution.ChapterTwo.A39.lossOfBreadwinnerCovered' does not depend on any axioms
+'Constitution.ChapterTwo.A40.needAloneInsufficient' does not depend on any axioms
+'Constitution.ChapterTwo.A41.municipalCareFreeForCitizen' does not depend on any axioms
+'Constitution.ChapterTwo.A42.ownPropertyDamageCovered' does not depend on any axioms
+'Constitution.ChapterTwo.A43.vocationalAtEnterpriseFree' does not depend on any axioms
+'Constitution.ChapterTwo.A44.teachingIsGuaranteed' does not depend on any axioms
+'Constitution.ChapterTwo.A45.lawfulSelfProtection' does not depend on any axioms
+'Constitution.ChapterTwo.A46.omissionOfAssociationReviewable' does not depend on any axioms
+'Constitution.ChapterTwo.A47.juryScopeLeftOpenOutsideStatute' does not depend on any axioms
+'Constitution.ChapterTwo.A48.counselAtMomentOfCharge' does not depend on any axioms
+'Constitution.ChapterTwo.A49.nonfinalSentencePreservesPresumption' does not depend on any axioms
+'Constitution.ChapterTwo.A50.mayRequestMitigation' does not depend on any axioms
+'Constitution.ChapterTwo.A51.closeRelativeAndOther' does not depend on any axioms
+'Constitution.ChapterTwo.A52.abuseVictimGetsAccess' does not depend on any axioms
+'Constitution.ChapterTwo.A53.unlawfulCausalOmission' does not depend on any axioms
+'Constitution.ChapterTwo.A54.laterMitigationApplies' does not depend on any axioms
+'Constitution.ChapterTwo.A55.aimAloneInsufficient' does not depend on any axioms
+'Constitution.ChapterTwo.A56.excludedRightOverridesEmergencyConditions' does not depend on any axioms
+'Constitution.ChapterTwo.A56.unknownPartOutsideList' does not depend on any axioms
+'Constitution.ChapterTwo.A56.onlyFirstPartOf23' does not depend on any axioms
+'Constitution.ChapterTwo.A56.timeLimitRequired' does not depend on any axioms
+'Constitution.ChapterTwo.A57.worseningAloneBarsRetroactivity' does not depend on any axioms
+'Constitution.ChapterTwo.A58.naturalWealthDuty' does not depend on any axioms
+'Constitution.ChapterTwo.A59.convictionsAloneGiveGround' does not depend on any axioms
+'Constitution.ChapterTwo.A59.religionAloneGivesGround' does not depend on any axioms
+'Constitution.ChapterTwo.A60.ageBoundary' does not depend on any axioms
+'Constitution.ChapterTwo.A61.citizenCannotBeExtradited' does not depend on any axioms
+'Constitution.ChapterTwo.A62.treatyExceptionForForeignCitizen' does not depend on any axioms
+'Constitution.ChapterTwo.A63.treatyCannotCancelPoliticalExtraditionBar' does not depend on any axioms
+'Constitution.ChapterTwo.A64.complianceNecessary' does not depend on any axioms
+'Constitution.ChapterTwo.Checks.emergencyReferenceMatchesSource' does not depend on any axioms
+'Constitution.ChapterTwo.Checks.treatyBasisCoexistsWithCitizenBar' does not depend on any axioms
+'Constitution.ChapterTwo.Checks.emergencyCaseWithProtectedPrivacy' does not depend on any axioms
+Положений по TXT и Lean: 113. Именованных теорем: 57.
+tests/mutate_chapter_one.py
+info: russian-laws: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/5] Built Constitution
+✔ [3/5] Built ChapterOne
+✔ [4/5] Built ChapterOneChecks
+Build completed successfully.
+ст. 5: подменить устав конституцией — republicAndRegionDiffer
+ст. 13: слить два прочтения — readingsDiffer
+ст. 13: игнорировать действия — actionsAloneSuffice
+ст. 13: пропустить религиозную рознь — religiousHatredAlone
+ст. 14: заменить равенство объединений рефлексивностью — equalityBetweenDistinctReligiousGroupsRequired
+1.1 демократия — democracyRequired
+2 высшая ценность — highestValueRequired
+3.1 носитель суверенитета — peopleHoldSovereignty
+3.2 оставить непосредственный канал — localChannelRequired
+3.3 оставить референдум — freeElectionsRequired
+3.4 оставить захват власти — appropriationProsecuted
+4.1 обратить импликацию — sovereigntyRequiredInside
+4.1 снять требование суверенитета — sovereigntyRequiredInside
+4.2 убрать федеральные законы — federalLawSupreme
+4.3 убрать неприкосновенность — inviolabilityRequired
+5.1 рефлексивность — distinctSubjectsEqual
+5.2 конституция края — kraiHasCharter
+5.3 убрать самоопределение — selfDeterminationRequired
+5.4 рефлексивность — distinctSubjectsEqualBeforeFederalBody
+6.2 распространить норму за пределы РФ — territorialScope
+6.2 убрать права — citizensRightsRequired
+11.2 принять делегирование за статус органа субъекта — delegatedPowerCompatible
+12 убрать гарантию — localGovernmentGuarantee
+13.3 убрать многопартийность — multipartyRequired
+13.5 исключить социальную рознь — socialHatredGround
+14.2 убрать отделение — religiousSeparationRequired
+15.1 убрать прямое действие — directEffectRequired
+15.2 исключить законы — statutesMustBeObserved
+16.1 исключить основы — chapterOneFoundations
+16.2 снять соответствие — otherProvisionsMustConform
+tests/mutate_chapter_two.py
+Civil.juryRightNecessary обнаруживает подмену
+Civil.detentionBoundary обнаруживает подмену
+Civil.onlyCompetentActorAndAffectedDocument обнаруживает подмену
+Civil.onlyCompetentActorAndAffectedDocument обнаруживает подмену
+Civil.eitherGroundIsEnoughForThisCondition обнаруживает подмену
+Civil.eitherElectoralExclusion обнаруживает подмену
+Social.priorEquivalentCompensationBoundary обнаруживает подмену
+Social.careAtEighteenthBirthday обнаруживает подмену
+Social.counselAtMomentOfCharge обнаруживает подмену
+Justice.nonfinalSentencePreservesPresumption обнаруживает подмену
+Justice.timeLimitRequired обнаруживает подмену
+Justice.worseningAloneBarsRetroactivity обнаруживает подмену
+Justice.religionAloneGivesGround обнаруживает подмену
+Justice.ageBoundary обнаруживает подмену
+Обнаружено 14 из 14
+tests/mutate_constitution.py
+Обнаружена: отключить обязанность публикации (строка 44)
+Обнаружена: потребовать оба основания запрета (строка 35)
+Обнаружена: исключить условие затрагивания прав (строка 51)
+Обнаружена: исключить условие нормативности (строка 51)
+Обнаружена: считать достаточной любую официальную публикацию (строка 40)
+Обнаружена: считать любое из предписаний конфликтом (строка 74)
+Обнаружено 6 из 6
+tests/mutate_federation_judiciary.py
+All subject names and groups agree with 65.1
+admissionRequiresCompliance: подмена обнаружена
+bothSubjectsMustConsent: подмена обнаружена
+boundaryException: подмена обнаружена
+subjectConsentRequired: подмена обнаружена
+federalAndRegionalProgramsDiffer: подмена обнаружена
+minimumBoundary: подмена обнаружена
+federalThreshold: подмена обнаружена
+subjectHeadPermanentResidence: подмена обнаружена
+limitingRightsBarsThisGround: подмена обнаружена
+adoptedLawBeforeSignature: подмена обнаружена
+partialDistrictException: подмена обнаружена
+partialDistrictException: подмена обнаружена
+thresholdPair: подмена обнаружена
+thresholdPair: подмена обнаружена
+oneFifthBoundary: подмена обнаружена
+fiveSeatsAreNotTheDuma: подмена обнаружена
+externalTreatyOnlyBeforeEntry: подмена обнаружена
+concreteReviewRoutes: подмена обнаружена
+awardRequiresBoth: подмена обнаружена
+Detected 19 semantic mutations
+tests/mutate_government_framing.py
+Build completed successfully.
+chairAndCabinetDeadlines: подмена обнаружена
+decisionDueOnSubmission: подмена обнаружена
+exactThirdExcluded: подмена обнаружена
+dissolvedAloneRequiresAppointment: подмена обнаружена
+tieInsufficient: подмена обнаружена
+partialResourcesInsufficient: подмена обнаружена
+partialResourcesInsufficient: подмена обнаружена
+exerciseRequiresControl: подмена обнаружена
+opinionRequired: подмена обнаружена
+transferNeedsBothResources: подмена обнаружена
+senateExactFifth: подмена обнаружена
+assemblyExactTwoThirds: подмена обнаружена
+exactSeparateThreshold: подмена обнаружена
+exactTwoThirdsSufficientForThreshold: подмена обнаружена
+confirmationExcludesAdoption: подмена обнаружена
+oneFifth: подмена обнаружена
+turnoutMustExceedHalf: подмена обнаружена
+turnoutMustExceedHalf: подмена обнаружена
+futureGenerationsIncluded: подмена обнаружена
+treatyConflictIsProvisionSpecific: подмена обнаружена
+governmentNameContinues: подмена обнаружена
+judgeKeepsPowersUntilOwnTermEnds: подмена обнаружена
+firstCouncilDay: подмена обнаружена
+privateConductOutsideImmunityException: подмена обнаружена
+tests/mutate_parliament.py
+rejectedLawRequiresReconsideration: подмена обнаружена
+budgetCannotBeDeemedApprovedBySilence: подмена обнаружена
+totalWithDeclinedFormerSeat: подмена обнаружена
+inspectionExceptionHasOwnBasis: подмена обнаружена
+day30AndEarlyCall: подмена обнаружена
+courtsNeedJurisdiction: подмена обнаружена
+specialMinisterExcluded: подмена обнаружена
+exactOverrideBoundary: подмена обнаружена
+noSilentApprovalOfBudget: подмена обнаружена
+seventhDayRequestStopsClock: подмена обнаружена
+fkzNeedsBothChambers: подмена обнаружена
+firstYearBarIsGroundSpecific: подмена обнаружена
+tests/mutate_president.py
+Build completed successfully.
+oneSenatorCannotRemovePresident: подмена обнаружена
+ageAndResidenceBoundaries: подмена обнаружена
+ageAndResidenceBoundaries: подмена обнаружена
+ageAndResidenceBoundaries: подмена обнаружена
+courtDecisionEndsThisGround: подмена обнаружена
+twoSubsequentTerms: подмена обнаружена
+proposalOmittedAfterDismissal: подмена обнаружена
+councilGetsAccountsChair: подмена обнаружена
+threatRequiresDumaNotice: подмена обнаружена
+bothChambersMustBeInformed: подмена обнаружена
+exclusionLimitedToThisGround: подмена обнаружена
+twoThirdsBoundary: подмена обнаружена
+bothCourtOpinionsRequired: подмена обнаружена

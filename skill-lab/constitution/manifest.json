@@ -1,0 +1,90 @@
+{
+  "edition": "2022-10-06",
+  "source": "sources/constitution-ru.txt",
+  "source_sha256": "dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf",
+  "cases": [
+    {
+      "case": "travel",
+      "id": 7,
+      "discovery": "reviews/rerun/civil.md",
+      "inputs": {
+        "skill-lab/constitution/travel/Source.txt": "22a53350a8da2c5e86311c194b7d9e000237c0840fbf41db3ddd4a8e9c5b01dc"
+      }
+    },
+    {
+      "case": "extradition",
+      "id": 8,
+      "discovery": "reviews/rerun/justice.md",
+      "inputs": {
+        "skill-lab/constitution/extradition/Source.txt": "4025009a498306ba40691ac6a7fa7106913569d1f6a29e7ee45519ccfb3662a6"
+      }
+    },
+    {
+      "case": "fkz",
+      "id": 9,
+      "discovery": "reviews/rerun/ch05.md",
+      "inputs": {
+        "skill-lab/constitution/fkz/Source.txt": "abf5f636203300e79ff57311f44969ed9fd87302ce40be05e13717021527b286"
+      }
+    },
+    {
+      "case": "budget",
+      "id": 10,
+      "discovery": "reviews/rerun/legislation.md",
+      "inputs": {
+        "skill-lab/constitution/budget/Source.txt": "501972724d584200c406be4a5d4e2927ea1fb08ca3e314f2e232a9c1418a180d",
+        "skill-lab/constitution/budget/Model.lean": "84ab3ccd027a1ee8cf6012a9a415d179dfe1ecb4d63545e6772d584bfd1679d5"
+      }
+    },
+    {
+      "case": "district",
+      "id": 11,
+      "discovery": "reviews/rerun/prosecutors.md",
+      "inputs": {
+        "skill-lab/constitution/district/Source.txt": "0239bde6d6ddcc347d359bc752db969635dd4ff3b21cff005fbdb2a7c2c703f6",
+        "skill-lab/constitution/district/Model.lean": "2dc0fddc6e1b61ad6f74fb56ee76f4b2b05df46f367362be71397f5478c67568"
+      }
+    },
+    {
+      "case": "initiative",
+      "id": 12,
+      "discovery": "reviews/rerun/presidentialacts.md",
+      "inputs": {
+        "skill-lab/constitution/initiative/Source.txt": "e788aab46e0b39b67da5442b7afb13c6402959f8875888fa1b84448d2e9ea3ca",
+        "skill-lab/constitution/initiative/Model.lean": "2bea79880b39004c7fc3247b09152e722d3f420deb9b1f262b0b2bdb5f4040fd"
+      }
+    },
+    {
+      "case": "cross-hash",
+      "id": 13,
+      "discovery": "reviews/rerun/chambers.md",
+      "inputs": {
+        "skill-lab/constitution/cross-hash/Source.txt": "e788aab46e0b39b67da5442b7afb13c6402959f8875888fa1b84448d2e9ea3ca"
+      }
+    },
+    {
+      "case": "transition-scope",
+      "id": 14,
+      "discovery": "reviews/rerun/transition.md",
+      "inputs": {
+        "skill-lab/constitution/transition-scope/Source.txt": "3b5b895db0d164fe74819a66352ce19555d915503b8fb930ddd8f430507e5ced"
+      }
+    },
+    {
+      "case": "chapter-seam",
+      "id": 15,
+      "discovery": "reviews/rerun/ch02.md",
+      "inputs": {
+        "skill-lab/constitution/chapter-seam/Source.txt": "81068555eb90213a00ad56dbf4d3eb2be94414d2c57e55ec3571ec751f06b41b"
+      }
+    }
+  ],
+  "skills": {
+    "skill-lab/original/law-to-lean/SKILL.md": "5c53f27621710ade490960131f7926abb92b516fd29578521f4a2830f1de8aab",
+    "skill-lab/original/law-to-lean-workflow/SKILL.md": "6352cecb0451574ca8ed654a941358c996dd62968b748de0faa6b71a24bacca6",
+    "skill-lab/original/lean-law-review/SKILL.md": "b95faa08be797e53095dd4e9e965aa426bef423f6d962140c1595f66eb351f62",
+    "skill-lab/candidate/law-to-lean/SKILL.md": "8e7a1e349f9c7958cf718cfdc351103f0e274d6d4ee633b26eb539a03f2f2815",
+    "skill-lab/candidate/law-to-lean-workflow/SKILL.md": "9cbf94f3d2a5ed55e872b822087f60f745e4bc01e659195ea1c512b6f5fd26b5",
+    "skill-lab/candidate/lean-law-review/SKILL.md": "eaedd1d4939c3220dcb51b429f9990a1e6e9040b8ab8aa77264f9080b01d78d1"
+  }
+}

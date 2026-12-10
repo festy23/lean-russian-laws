@@ -1,0 +1,37 @@
+++ dirname reproduce.sh
++ cd .
++ lean=/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ shasum -a 256 Model.lean
+a51cb6b8d6006cc48e40d3bce4276b8fe3d36a3761c7d86d4326c20fa31d95f4  Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Witness.lean
+'both' does not depend on any axioms
+[(true, true, true), (true, false, true), (false, true, true), (false, false, false)]
+'firstAloneWrong' does not depend on any axioms
+'secondAloneWrong' does not depend on any axioms
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean SourceChecks.lean
+SourceChecks.lean:4:59: error: type mismatch
+  rfl
+has type
+  ?m.12 = ?m.12 : Prop
+but is expected to have type
+  approved true false = false : Prop
+SourceChecks.lean:5:60: error: type mismatch
+  rfl
+has type
+  ?m.16 = ?m.16 : Prop
+but is expected to have type
+  approved false true = false : Prop
++ echo 'Original source checks failed as expected'
+Original source checks failed as expected
++ mkdir -p correction
++ sed 's/a || b/a \&\& b/' Model.lean
++ cp SourceChecks.lean correction/
++ cd correction
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean SourceChecks.lean

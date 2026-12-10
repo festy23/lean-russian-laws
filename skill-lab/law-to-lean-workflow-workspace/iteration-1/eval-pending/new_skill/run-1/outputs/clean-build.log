@@ -1,0 +1,9 @@
+info: pending: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/4] Built Model
+ℹ [3/4] Built Checks
+info: ././././Checks.lean:7:0: 'seventh' does not depend on any axioms
+info: ././././Checks.lean:8:0: 'countedBeforeLimit' does not depend on any axioms
+info: ././././Checks.lean:9:0: 'countedAtLimit' does not depend on any axioms
+info: ././././Checks.lean:10:0: 'rejectedAfterLimit' does not depend on any axioms
+Build completed successfully.

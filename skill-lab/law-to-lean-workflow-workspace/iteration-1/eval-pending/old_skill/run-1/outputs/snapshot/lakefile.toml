@@ -1,0 +1,9 @@
+name = "article5"
+version = "1.0.0"
+defaultTargets = ["Validation"]
+
+[[lean_lib]]
+name = "Model"
+
+[[lean_lib]]
+name = "Validation"

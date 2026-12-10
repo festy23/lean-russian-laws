@@ -1,0 +1,248 @@
+{
+  "original/law-to-lean-workflow": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  },
+  "original/law-to-lean": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  },
+  "original/lean-law-review": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  },
+  "candidate/law-to-lean-workflow": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  },
+  "candidate/law-to-lean": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  },
+  "candidate/lean-law-review": {
+    "valid": true,
+    "errors": 0,
+    "warnings": 2,
+    "checks": [
+      {
+        "check": "SKILL.md существует",
+        "status": "ok"
+      },
+      {
+        "check": "YAML frontmatter",
+        "status": "ok"
+      },
+      {
+        "check": "name: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "description: в YAML",
+        "status": "ok"
+      },
+      {
+        "check": "Нет секции Installation",
+        "status": "ok"
+      },
+      {
+        "check": "Нет захардкоженных путей",
+        "status": "ok"
+      },
+      {
+        "check": "Триггер-фразы",
+        "status": "warning",
+        "detail": "Рекомендуется добавить триггер-фразы"
+      },
+      {
+        "check": "Директория scripts/",
+        "status": "warning",
+        "detail": "Нет директории scripts/"
+      }
+    ]
+  }
+}

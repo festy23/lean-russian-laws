@@ -1,0 +1,39 @@
+++ dirname independent/run.sh
++ cd independent
++ lean=/private/tmp/lean-4.19.0-darwin_aarch64/bin/lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
++ cp ../snapshot/Model.lean Model.lean
++ shasum -a 256 Model.lean
+5a88b28dea14a24de320a1f1eb8384054f1aec8b5d7db825e52f60a2e0b62b4f  Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Checks.lean
+'seventh' does not depend on any axioms
+'beforeDeadline' does not depend on any axioms
+'atDeadline' does not depend on any axioms
+'afterDeadline' does not depend on any axioms
++ mkdir -p mutant
++ sed 's/day ≤ 7/day < 7/' Model.lean
++ cp Checks.lean mutant/Checks.lean
++ cd mutant
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o Model.olean Model.lean
++ cat result.log
+Model.lean:2:38: error: type mismatch
+  rfl
+has type
+  ?m.64 = ?m.64 : Prop
+but is expected to have type
+  counted 7 = true : Prop
++ sed -n 1p Model.lean
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean -o MutantDef.olean MutantDef.lean
++ sed -e 's/^import Model$/import MutantDef/' -e '/^#print axioms/d' Checks.lean
++ LEAN_PATH=.
++ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean MutantChecks.lean
++ cat cases.log
+MutantChecks.lean:3:41: error: type mismatch
+  rfl
+has type
+  ?m.30 = ?m.30 : Prop
+but is expected to have type
+  counted 7 = true : Prop

@@ -1,0 +1,4 @@
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+84ab3ccd027a1ee8cf6012a9a415d179dfe1ecb4d63545e6772d584bfd1679d5  Model.lean
+'budgetBothOutcomes' does not depend on any axioms
+'ordinaryOnlyApproval' does not depend on any axioms

@@ -1,0 +1,81 @@
+original ['lean', 'Definition.lean'] 0 counted (day : Nat) : Bool
+
+original ['lake', 'build', 'Checks'] 0 info: pending: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/4] Built Model
+ℹ [3/4] Built Checks
+info: ././././Checks.lean:7:0: 'seventh' does not depend on any axioms
+info: ././././Checks.lean:8:0: 'countedBeforeLimit' does not depend on any axioms
+info: ././././Checks.lean:9:0: 'countedAtLimit' does not depend on any axioms
+info: ././././Checks.lean:10:0: 'rejectedAfterLimit' does not depend on any axioms
+Build completed successfully.
+
+original ['lake', 'env', 'lean', 'Independent.lean'] 0 'firstDayCounts' does not depend on any axioms
+'everyTimelyDayCounts' depends on axioms: [propext]
+'everyLateDayRejected' depends on axioms: [propext]
+
+strict ['lean', 'Definition.lean'] 0 counted (day : Nat) : Bool
+
+strict ['lake', 'build', 'Checks'] 1 info: pending: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✖ [2/4] Building Model
+trace: .> LEAN_PATH=././.lake/build/lib/lean /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean ././././Model.lean -R ./././. -o ././.lake/build/lib/lean/Model.olean -i ././.lake/build/lib/lean/Model.ilean -c ././.lake/build/ir/Model.c --json
+error: ././././Model.lean:2:38: type mismatch
+  rfl
+has type
+  ?m.64 = ?m.64 : Prop
+but is expected to have type
+  counted 7 = true : Prop
+error: Lean exited with code 1
+Some required builds logged failures:
+- Model
+error: build failed
+
+late ['lean', 'Definition.lean'] 0 counted (day : Nat) : Bool
+
+late ['lake', 'build', 'Checks'] 1 info: pending: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/4] Built Model
+✖ [3/4] Building Checks
+trace: .> LEAN_PATH=././.lake/build/lib/lean /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean ././././Checks.lean -R ./././. -o ././.lake/build/lib/lean/Checks.olean -i ././.lake/build/lib/lean/Checks.ilean -c ././.lake/build/ir/Checks.c --json
+error: ././././Checks.lean:5:50: type mismatch
+  rfl
+has type
+  ?m.43 = ?m.43 : Prop
+but is expected to have type
+  counted 8 = false : Prop
+info: ././././Checks.lean:7:0: 'seventh' does not depend on any axioms
+info: ././././Checks.lean:8:0: 'countedBeforeLimit' does not depend on any axioms
+info: ././././Checks.lean:9:0: 'countedAtLimit' does not depend on any axioms
+info: ././././Checks.lean:10:0: 'rejectedAfterLimit' depends on axioms: [sorryAx]
+error: Lean exited with code 1
+Some required builds logged failures:
+- Checks
+error: build failed
+
+early ['lean', 'Definition.lean'] 0 counted (day : Nat) : Bool
+
+early ['lake', 'build', 'Checks'] 0 info: pending: no previous manifest, creating one from scratch
+info: toolchain not updated; no toolchain information found
+✔ [2/4] Built Model
+ℹ [3/4] Built Checks
+info: ././././Checks.lean:7:0: 'seventh' does not depend on any axioms
+info: ././././Checks.lean:8:0: 'countedBeforeLimit' does not depend on any axioms
+info: ././././Checks.lean:9:0: 'countedAtLimit' does not depend on any axioms
+info: ././././Checks.lean:10:0: 'rejectedAfterLimit' does not depend on any axioms
+Build completed successfully.
+
+early ['lake', 'env', 'lean', 'Independent.lean'] 1 Independent.lean:3:45: error: type mismatch
+  rfl
+has type
+  ?m.17 = ?m.17 : Prop
+but is expected to have type
+  counted 1 = true : Prop
+Independent.lean:4:73: error: unsolved goals
+d : Nat
+h : d ≤ 7
+⊢ 6 ≤ d
+'firstDayCounts' depends on axioms: [sorryAx]
+'everyTimelyDayCounts' depends on axioms: [propext, sorryAx]
+'everyLateDayRejected' depends on axioms: [propext]
+

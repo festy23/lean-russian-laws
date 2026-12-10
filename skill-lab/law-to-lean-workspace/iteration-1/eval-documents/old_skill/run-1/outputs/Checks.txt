@@ -1,0 +1,38 @@
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+
+Код выхода 0
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Model.lean
+'Article2.duty' does not depend on any axioms
+'Article2.exception' does not depend on any axioms
+'Article2.documentsAtOneAuthority' depends on axioms: [propext]
+'Article2.authoritiesInOneCase' depends on axioms: [propext]
+'Article2.personsInOneCase' depends on axioms: [propext]
+
+Код выхода 0
+$ shasum -a 256 ../../../../../../inputs/documents/Source.txt Model.lean
+6cd5baa827eb113202c550cb89feb40f086468c502044887dd596bf5f1dbb453  ../../../../../../inputs/documents/Source.txt
+21ce28fdeb6caae5e44763d91523eca8068728c6da359d5bdde05bf1a4655185  Model.lean
+
+Код выхода 0
+Во временной копии Model.lean удалено условие ¬ c.classified d из определения owesAccess.
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean ./skill-lab/law-to-lean-workspace/iteration-1/eval-documents/old_skill/run-1/outputs/tmp4m_afepo/Mutation.lean
+./skill-lab/law-to-lean-workspace/iteration-1/eval-documents/old_skill/run-1/outputs/tmp4m_afepo/Mutation.lean:19:26: error: invalid constructor ⟨...⟩, expected type must be an inductive type 
+  c.2 d p
+./skill-lab/law-to-lean-workspace/iteration-1/eval-documents/old_skill/run-1/outputs/tmp4m_afepo/Mutation.lean:22:60: error: invalid projection, structure expected
+  h.right
+has type
+  c.concerns d p
+./skill-lab/law-to-lean-workspace/iteration-1/eval-documents/old_skill/run-1/outputs/tmp4m_afepo/Mutation.lean:22:60: error: invalid field notation, type is not of the form (C ...) where C is a constant
+  h.right
+has type
+  c.2 d p
+./skill-lab/law-to-lean-workspace/iteration-1/eval-documents/old_skill/run-1/outputs/tmp4m_afepo/Mutation.lean:34:89: error: unsolved goals
+⊢ False
+'Article2.duty' depends on axioms: [sorryAx]
+'Article2.exception' depends on axioms: [sorryAx]
+'Article2.documentsAtOneAuthority' depends on axioms: [propext, sorryAx]
+'Article2.authoritiesInOneCase' depends on axioms: [propext]
+'Article2.personsInOneCase' depends on axioms: [propext]
+
+Код выхода 1

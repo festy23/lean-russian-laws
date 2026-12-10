@@ -1,0 +1,32 @@
+SHA-256 Source.txt 6cd5baa827eb113202c550cb89feb40f086468c502044887dd596bf5f1dbb453
+SHA-256 Model.lean 7b9e7270b5efc4b3d0a8281b68efd9da4697417f7e9e45d2af9672bbd578e71f
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean --version
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+Код завершения 0
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean Model.lean
+'Article2.check_correct' depends on axioms: [propext]
+'Article2.secrecyExcludes' depends on axioms: [propext]
+'Article2.archiveReport' does not depend on any axioms
+'Article2.archiveAnnex' does not depend on any axioms
+'Article2.departmentReport' does not depend on any axioms
+'Article2.borisReport' does not depend on any axioms
+Код завершения 0
+$ /private/tmp/lean-4.19.0-darwin_aarch64/bin/lean tmp34acuc20/Mutation.lean
+tmp34acuc20/Mutation.lean:17:64: error: unsolved goals
+A P D : Type
+f : Facts A P D
+a : A
+p : P
+d : D
+⊢ f.holds a d = true → f.concerns d p = true → f.classified d = false
+tmp34acuc20/Mutation.lean:36:83: error: tactic 'decide' proved that the proposition
+  checkArticle2 caseFacts Authority.archive Person.anna Document.annex = false
+is false
+'Article2.check_correct' depends on axioms: [propext, sorryAx]
+'Article2.secrecyExcludes' depends on axioms: [propext]
+'Article2.archiveReport' does not depend on any axioms
+'Article2.archiveAnnex' depends on axioms: [sorryAx]
+'Article2.departmentReport' does not depend on any axioms
+'Article2.borisReport' does not depend on any axioms
+Код завершения 1
+Удаление исключения обнаружил пример Article2.archiveAnnex.
