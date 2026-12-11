@@ -1,5 +1,6 @@
 """Semantic mutation checks for chapters 3 and 7. Run with the pinned lean on PATH."""
 from pathlib import Path
+from model_paths import model_path
 import json
 import re
 import subprocess
@@ -52,7 +53,7 @@ def check_federal_subject_names():
         names = group.removesuffix(" - города федерального значения").split(", ")
         literal = json.dumps(names, ensure_ascii=False)
         examples.append(f"example : Constitution.Federation.A65.listed .{kind} = {literal} := by decide")
-    source = (ROOT / "Federation.lean").read_text()
+    source = (model_path("Federation")).read_text()
     with tempfile.TemporaryDirectory() as work:
         path = Path(work) / "CheckRoster.lean"
         path.write_text(source + "\n" + "\n".join(examples))
@@ -63,5 +64,5 @@ def check_federal_subject_names():
 if __name__ == "__main__":
     check_federal_subject_names()
     for module, changes in MUTATIONS.items():
-        run_mutations(ROOT / f"{module}.lean", changes)
+        run_mutations(model_path(module), changes)
     print(f"Detected {sum(map(len, MUTATIONS.values()))} semantic mutations")

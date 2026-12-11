@@ -1,6 +1,6 @@
 # Независимое ревью статьи 129
 
-[Ожидания до чтения модели](../expectations/prosecutors.md), [источник](../../../sources/constitution-ru.txt#L2424), [снимок](../snapshot.json), [формулы](../../../Judiciary.lean#L266). Сверены шесть частей редакции 06.10.2022 и стыки со ст. 83 п. «е.1» и 102 ч. 1 п. «з». SHA-256 источника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, Judiciary fc7001f7edf6bf1293dfe77ae233ef427e7e0e5f02d4e6ddf2054f8d79343196, President 7fde11357a89a0668c3be353fc603d7b94aeb8b38ac39e8316bc4f6743c8fe05, Parliament 56e02b28975d4ad1b4112a417ee3fdbdab44554b5899efebe7d9f634aac4006f. Версии Lean 4.19.0 (6caaee842e94), Python 3.14.6.
+[Ожидания до чтения модели](../expectations/prosecutors.md), [источник](../../../sources/constitution-ru.txt#L2424), [снимок](../snapshot.json), [формулы](../../../constituion-rf/chapter-07/Judiciary.lean#L266). Сверены шесть частей редакции 06.10.2022 и стыки со ст. 83 п. «е.1» и 102 ч. 1 п. «з». SHA-256 источника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, Judiciary fc7001f7edf6bf1293dfe77ae233ef427e7e0e5f02d4e6ddf2054f8d79343196, President 7fde11357a89a0668c3be353fc603d7b94aeb8b38ac39e8316bc4f6743c8fe05, Parliament 56e02b28975d4ad1b4112a417ee3fdbdab44554b5899efebe7d9f634aac4006f. Версии Lean 4.19.0 (6caaee842e94), Python 3.14.6.
 
 | Часть | Обратное чтение и границы |
 |---|---|

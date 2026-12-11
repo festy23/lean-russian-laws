@@ -2,7 +2,7 @@
 
 **Принято с оговоркой об объёме исключения в ст. 81 ч. 2.** При двух прежних гражданствах разные прочтения предложения об исключении дают разные результаты проверки одного кандидата. Из текста исследованной редакции однозначная ошибка формализации не следует.
 
-[Предварительные ожидания](../expectations/presidency.md) записаны до открытия кода и прежних заключений. Исследована публикация от 06.10.2022, [строки 1235–1439](../../../sources/constitution-ru.txt#L1235), [модель](../../../President.lean), [снимок](../snapshot.json). SHA256 исходника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, President.lean 7fde11357a89a0668c3be353fc603d7b94aeb8b38ac39e8316bc4f6743c8fe05, Parliament.lean e98868e0a36ef4a994a49712cc476b5eeaff473f367e1cd306c59178c8d5f737, Government.lean 825a1527c372e12841e0f9aae7434b2a3e73419aa9d8a929b0d1b2857006ab6f.
+[Предварительные ожидания](../expectations/presidency.md) записаны до открытия кода и прежних заключений. Исследована публикация от 06.10.2022, [строки 1235–1439](../../../sources/constitution-ru.txt#L1235), [модель](../../../constituion-rf/chapter-04/President.lean), [снимок](../snapshot.json). SHA256 исходника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, President.lean 7fde11357a89a0668c3be353fc603d7b94aeb8b38ac39e8316bc4f6743c8fe05, Parliament.lean e98868e0a36ef4a994a49712cc476b5eeaff473f367e1cd306c59178c8d5f737, Government.lean 825a1527c372e12841e0f9aae7434b2a3e73419aa9d8a929b0d1b2857006ab6f.
 
 | Положение | Результат сверки условий и последствий |
 |---|---|

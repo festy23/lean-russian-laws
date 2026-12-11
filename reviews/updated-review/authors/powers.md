@@ -1,6 +1,6 @@
 # Авторская сверка статей 71–79.1
 
-Редакция официальной публикации 06.10.2022. Участок включает [строки 945–1230 текста](../../../sources/constitution-ru.txt#L945) и [69 позиций реестра](../../../CONSTITUTION-COVERAGE.md#L260). Проверены SHA-256 текста `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`, модуля [Federation.lean](../../../Federation.lean) `22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d`, текущего реестра `5df44a8eaa1bd0556d48208bc5a0bdb3098dd1b9ae4dfbff6a3c86caf4b75974`.
+Редакция официальной публикации 06.10.2022. Участок включает [строки 945–1230 текста](../../../sources/constitution-ru.txt#L945) и [69 позиций реестра](../../../CONSTITUTION-COVERAGE.md#L260). Проверены SHA-256 текста `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`, модуля [Federation.lean](../../../constituion-rf/chapter-03/Federation.lean) `22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d`, текущего реестра `5df44a8eaa1bd0556d48208bc5a0bdb3098dd1b9ae4dfbff6a3c86caf4b75974`.
 
 | Норма | Обратное чтение определений и контролируемое следствие |
 |---|---|

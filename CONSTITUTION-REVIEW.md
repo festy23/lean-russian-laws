@@ -37,7 +37,7 @@ python3 tests/mutate_constitution.py
 
 ## Перенос результатов проверки в Lean
 
-[Constitution.lean](Constitution.lean), SHA-256 `6c3f0b0bbf067d8308c6740ee83f8e1aa358269131d83e38222d1fff96836c1c`. В пространстве имён `Constitution.Article15Part3.Regression` каждой из шести мутаций сопоставлен конкретный свидетель расхождения с исходным правилом. Теорема `publicNoticeImpliesOfficialPublication` проверяет согласованность двух наблюдаемых признаков публикации для каждого акта.
+[Constitution.lean](constituion-rf/chapter-01/Constitution.lean), SHA-256 `6c3f0b0bbf067d8308c6740ee83f8e1aa358269131d83e38222d1fff96836c1c`. В пространстве имён `Constitution.Article15Part3.Regression` каждой из шести мутаций сопоставлен конкретный свидетель расхождения с исходным правилом. Теорема `publicNoticeImpliesOfficialPublication` проверяет согласованность двух наблюдаемых признаков публикации для каждого акта.
 
 В пространстве имён `Constitution.ProvisionalTreaty` модель применяется к конкретному положению временно применяемого договора РФ. Расхождение с законом, действие на права и стадия переходного срока заданы юридически квалифицированными фактами.
 

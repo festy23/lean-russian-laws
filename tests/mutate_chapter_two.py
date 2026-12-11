@@ -1,5 +1,6 @@
 """Проверка выбранных смысловых подмен в статьях 17–64 (Lean из lean-toolchain)."""
 from pathlib import Path
+from model_paths import model_path
 import re
 import subprocess
 import tempfile
@@ -35,7 +36,7 @@ MUTATIONS = [
 def run():
     with tempfile.TemporaryDirectory() as directory:
         for module in dict.fromkeys(m[0] for m in MUTATIONS):
-            original = (ROOT / "ChapterTwo" / f"{module}.lean").read_text()
+            original = (model_path(f"ChapterTwo/{module}")).read_text()
             path = Path(directory) / f"{module}.lean"
             path.write_text(original)
             subprocess.run(["lean", str(path)], cwd=ROOT, check=True)

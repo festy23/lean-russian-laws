@@ -1,6 +1,6 @@
 # Передача перевода статей 71–79.1
 
-Исполнитель t11_powers. Источник — публикация 06.10.2022, строки 945–1230 в [извлечении](../../../sources/constitution-ru.txt#L945). [Реестр](../../../CONSTITUTION-COVERAGE.md#L260) указывает точные цитаты для пунктов и частей и соответствующие определения в [Federation.lean](../../../Federation.lean). SHA-256 текста — dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, модуля — 22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d, реестра — 0be0c93597459c7e44a820c7c7fb0f0fcabc66dcc602220b7dced8b874195faf.
+Исполнитель t11_powers. Источник — публикация 06.10.2022, строки 945–1230 в [извлечении](../../../sources/constitution-ru.txt#L945). [Реестр](../../../CONSTITUTION-COVERAGE.md#L260) указывает точные цитаты для пунктов и частей и соответствующие определения в [Federation.lean](../../../constituion-rf/chapter-03/Federation.lean). SHA-256 текста — dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, модуля — 22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d, реестра — 0be0c93597459c7e44a820c7c7fb0f0fcabc66dcc602220b7dced8b874195faf.
 
 | Положение | Сверенные условия и проверяемые следствия |
 |---|---|

@@ -1,6 +1,6 @@
 # Глава 3, статьи 65–70, включая 67.1
 
-Редакция 06.10.2022. [Ожидания до чтения реализации](../expectations/fed.md), [31 строка реестра и хеши](../snapshot.json), [источник](../../../sources/constitution-ru.txt), [модель](../../../Federation.lean). SHA-256 TXT dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, Federation.lean 22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d, инструкции 449920d8a3d21cfe6c90c1a69a25e25a7d2056734882151830d78f133e069c13.
+Редакция 06.10.2022. [Ожидания до чтения реализации](../expectations/fed.md), [31 строка реестра и хеши](../snapshot.json), [источник](../../../sources/constitution-ru.txt), [модель](../../../constituion-rf/chapter-03/Federation.lean). SHA-256 TXT dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, Federation.lean 22ed34d506594d3ad19c1d8f6341f680abb37f3280b2be8113b7b724060cd33d, инструкции 449920d8a3d21cfe6c90c1a69a25e25a7d2056734882151830d78f133e069c13.
 
 | Статья | Обратное чтение и предел вывода |
 |---|---|

@@ -7,7 +7,7 @@ import tempfile
 
 def run_mutations(model_file, mutations):
     source = model_file.read_text()
-    root = model_file.parent
+    root = Path(__file__).resolve().parents[1]
     imports = re.findall(r"^import ([\w.]+)$", source, re.M)
     compiler = ["lean"]
     if imports:

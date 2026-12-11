@@ -74,11 +74,12 @@ MUTATIONS = [
 def main():
     with tempfile.TemporaryDirectory() as work:
         work = Path(work)
-        for name in ("ChapterOne.lean", "ChapterOneChecks.lean", "Constitution.lean",
-                     "lean-toolchain", "lakefile.toml"):
+        chapter = Path("constituion-rf/chapter-01")
+        shutil.copytree(ROOT / chapter, work / chapter)
+        for name in ("lean-toolchain", "lakefile.toml"):
             shutil.copyfile(ROOT / name, work / name)
         subprocess.run(["lake", "build", "ChapterOne"], cwd=work, check=True)
-        model = work / "ChapterOne.lean"
+        model = work / chapter / "ChapterOne.lean"
         original = model.read_text()
         for label, old, new, witness in MUTATIONS:
             if original.count(old) != 1:
@@ -90,7 +91,7 @@ def main():
                                   run.stdout + run.stderr)
             owners = []
             for filename, line in failures:
-                prefix = (work / filename).read_text().splitlines()[:int(line)]
+                prefix = (work / chapter / filename).read_text().splitlines()[:int(line)]
                 names = re.findall(r'^theorem (\w+)', '\n'.join(prefix), re.M)
                 if names:
                     owners.append(names[-1])

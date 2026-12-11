@@ -1,5 +1,6 @@
 """Сверяет нумерацию с текстом главы и проверяет зависимости всех именованных теорем."""
 from pathlib import Path
+from model_paths import model_path
 import re
 import subprocess
 import tempfile
@@ -25,7 +26,7 @@ def check():
     units, theorems = [], []
     for module in MODULES:
         scope = []
-        for line in (ROOT / "ChapterTwo" / f"{module}.lean").read_text().splitlines():
+        for line in (model_path(f"ChapterTwo/{module}")).read_text().splitlines():
             if match := re.match(r"^namespace ([\w.]+)$", line):
                 scope.append(match[1])
             elif re.match(r"^end(?: |$)", line):

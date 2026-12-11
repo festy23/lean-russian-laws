@@ -1,5 +1,6 @@
 """Проверяет границы глав 6, 8, 9 и переходных положений."""
 from pathlib import Path
+from model_paths import model_path
 from lean_mutations import run_mutations
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,4 +52,4 @@ MUTATIONS = {
 
 if __name__ == "__main__":
     for module, mutations in MUTATIONS.items():
-        run_mutations(ROOT / f"{module}.lean", mutations)
+        run_mutations(model_path(module), mutations)

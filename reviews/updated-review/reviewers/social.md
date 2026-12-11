@@ -1,6 +1,6 @@
 # Ревью статей 33–48
 
-Публикация 06.10.2022. [Ожидания по каждому предписанию](../expectations/social.md), [источник](../../../sources/constitution-ru.txt), [модель](../../../ChapterTwo/Social.lean), [снимок](../snapshot.json). SHA256 источника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, модуля 7afd9d5e926936ce4a8ca5c45718fd05a0c4fadce259f2f6d51f6469af447725. Оба совпали с реестром.
+Публикация 06.10.2022. [Ожидания по каждому предписанию](../expectations/social.md), [источник](../../../sources/constitution-ru.txt), [модель](../../../constituion-rf/chapter-02/ChapterTwo/Social.lean), [снимок](../snapshot.json). SHA256 источника dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf, модуля 7afd9d5e926936ce4a8ca5c45718fd05a0c4fadce259f2f6d51f6469af447725. Оба совпали с реестром.
 
 ## Смысловая сверка
 

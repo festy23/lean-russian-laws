@@ -1,6 +1,6 @@
 # Передача раздела второго, пункты 1–9
 
-Сверены строки 2567–2633 [зафиксированного текста](../../../sources/constitution-ru.txt#L2567), девять строк [реестра](../../../CONSTITUTION-COVERAGE.md#L663) и определения в [Framing.lean](../../../Framing.lean#L24). SHA-256 текста `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`, модуля `88f7d602cea31908688c148b88d712e1cb13bd7a7732b43954d51249b0549ca0`, реестра `3034d873b23744c0a2cc3dd2e7ab90c734f490872a9795bf15c78a64d24166f9`.
+Сверены строки 2567–2633 [зафиксированного текста](../../../sources/constitution-ru.txt#L2567), девять строк [реестра](../../../CONSTITUTION-COVERAGE.md#L663) и определения в [Framing.lean](../../../constituion-rf/preamble-and-transition/Framing.lean#L24). SHA-256 текста `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`, модуля `88f7d602cea31908688c148b88d712e1cb13bd7a7732b43954d51249b0549ca0`, реестра `3034d873b23744c0a2cc3dd2e7ab90c734f490872a9795bf15c78a64d24166f9`.
 
 | Положение и определение в Constitution.Transitional | Что следует из формулы |
 |---|---|

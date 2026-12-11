@@ -4,6 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 from hashlib import sha256
 from pathlib import Path
+from model_paths import model_path
 import re
 import subprocess
 import tempfile
@@ -77,7 +78,7 @@ def inventory():
 def declarations():
     names, theorems = {}, []
     for stem in FILES:
-        path = Path(stem + ".lean")
+        path = model_path(stem).relative_to(ROOT)
         scopes = []
         for n, line in enumerate((ROOT / path).read_text().splitlines(), 1):
             if m := re.fullmatch(r"namespace ([\w.]+)", line):
@@ -177,7 +178,7 @@ def main():
     elif REGISTRY.read_text() != contents:
         raise ValueError("Реестр устарел: проверьте изменения и выполните --write-registry")
     subprocess.run(["lake", "build"], cwd=ROOT, check=True)
-    subprocess.run(["lake", "env", "lean", "tests/ReviewRegressions.lean"], cwd=ROOT, check=True)
+    subprocess.run(["lake", "env", "lean", "constituion-rf/checks/ReviewRegressions.lean"], cwd=ROOT, check=True)
     with tempfile.TemporaryDirectory() as work:
         audit = Path(work) / "Audit.lean"
         audit.write_text("import WholeConstitution\nimport CollisionRights\nimport CollisionInstitutions\nimport CollisionFraming\n" + "\n".join(f"#print axioms {n}" for n in theorems))

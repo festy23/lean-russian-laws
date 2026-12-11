@@ -4,15 +4,51 @@ defaultTargets = ["WholeConstitution", "CollisionChecks"]
 
 [[lean_lib]]
 name = "ChapterOne"
+srcDir = "constituion-rf/chapter-01"
 roots = ["Constitution", "ChapterOne", "ChapterOneChecks"]
 
 [[lean_lib]]
 name = "ChapterTwo"
+srcDir = "constituion-rf/chapter-02"
+
+[[lean_lib]]
+name = "Federation"
+srcDir = "constituion-rf/chapter-03"
+
+[[lean_lib]]
+name = "President"
+srcDir = "constituion-rf/chapter-04"
+
+[[lean_lib]]
+name = "Parliament"
+srcDir = "constituion-rf/chapter-05"
+
+[[lean_lib]]
+name = "Government"
+srcDir = "constituion-rf/chapter-06"
+
+[[lean_lib]]
+name = "Judiciary"
+srcDir = "constituion-rf/chapter-07"
+
+[[lean_lib]]
+name = "Municipal"
+srcDir = "constituion-rf/chapter-08"
+
+[[lean_lib]]
+name = "Amendments"
+srcDir = "constituion-rf/chapter-09"
+
+[[lean_lib]]
+name = "Framing"
+srcDir = "constituion-rf/preamble-and-transition"
 
 [[lean_lib]]
 name = "WholeConstitution"
-roots = ["WholeConstitution", "Federation", "President", "Parliament", "ParliamentCrossChecks", "Government", "Judiciary", "Municipal", "Amendments", "Framing"]
+srcDir = "constituion-rf/checks"
+roots = ["WholeConstitution", "ParliamentCrossChecks"]
 
 [[lean_lib]]
 name = "CollisionChecks"
+srcDir = "constituion-rf/checks"
 roots = ["CollisionRights", "CollisionInstitutions", "CollisionFraming"]

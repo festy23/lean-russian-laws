@@ -1,5 +1,6 @@
 """Подмены условий модели главы 4, контроль именованных теорем Lean."""
 from pathlib import Path
+from model_paths import model_path
 from lean_mutations import run_mutations
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,4 +27,4 @@ MUTATIONS = [
 ]
 
 if __name__ == "__main__":
-    run_mutations(ROOT / "President.lean", MUTATIONS)
+    run_mutations(model_path("President"), MUTATIONS)

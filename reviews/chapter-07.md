@@ -21,7 +21,7 @@
 
 ## Сверка формул
 
-Публикация, принятая проектом за источник, датирована 06.10.2022. SHA-256 [текста](../sources/constitution-ru.txt) — `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`. Первичный SHA-256 [модели](../Judiciary.lean) — `e52a0a6ccbc0a2e9b96302aebac666362747b52bad40b7d0dc619a80e2a46d79`.
+Публикация, принятая проектом за источник, датирована 06.10.2022. SHA-256 [текста](../sources/constitution-ru.txt) — `dc9b29dd2a45628998351ad748eeeebff7a4400d84547714ddbfa47b4bbfbadf`. Первичный SHA-256 [модели](../constituion-rf/chapter-07/Judiciary.lean) — `e52a0a6ccbc0a2e9b96302aebac666362747b52bad40b7d0dc619a80e2a46d79`.
 
 | Положение | Обратное чтение и предел вывода |
 |---|---|

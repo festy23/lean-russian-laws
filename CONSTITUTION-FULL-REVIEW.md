@@ -1,6 +1,6 @@
 # Конституция РФ в Lean 4
 
-Проверен текст, официально опубликованный **6 октября 2022 года**. Общая цель Lake включает преамбулу, главы 1–9 и девять пунктов раздела второго. [Точка входа](WholeConstitution.lean) · [Реестр по положениям](CONSTITUTION-COVERAGE.md) · [Официальная публикация](https://publication.pravo.gov.ru/Document/View/0001202210060013) · [Библиографическая карточка Президентской библиотеки](https://www.prlib.ru/item/1395513)
+Проверен текст, официально опубликованный **6 октября 2022 года**. Общая цель Lake включает преамбулу, главы 1–9 и девять пунктов раздела второго. [Точка входа](constituion-rf/checks/WholeConstitution.lean) · [Реестр по положениям](CONSTITUTION-COVERAGE.md) · [Официальная публикация](https://publication.pravo.gov.ru/Document/View/0001202210060013) · [Библиографическая карточка Президентской библиотеки](https://www.prlib.ru/item/1395513)
 
 Ниже описан первоначальный цикл формализации. [Девять рецензий](reviews/README.md) относятся к указанным в них снимкам. [Карта повторного цикла](reviews/rerun/README.md) содержит границы новых заданий и ведёт к проверкам исправленной модели.
 
@@ -10,17 +10,17 @@
 
 | Участок | Заголовки статей | Части | Буквенные пункты | Реализация и сверка |
 | --- | ---: | ---: | ---: | --- |
-| Преамбула | — | — | — | Декларация принятия и её основания. Сверена отдельно агентом federation. [Framing](Framing.lean) |
+| Преамбула | — | — | — | Декларация принятия и её основания. Сверена отдельно агентом federation. [Framing](constituion-rf/preamble-and-transition/Framing.lean) |
 | Глава 1 | 16 | 38 | 0 | Подтверждены хеши прежних моделей и повторно выполнены регрессии. [Отчёт](CHAPTER-ONE-REVIEW.md) |
 | Глава 2 | 48 | 101 | 0 | Подтверждены хеши прежних моделей и повторно выполнены проверки. [Отчёт](CHAPTER-TWO-REVIEW.md) |
-| Глава 3 | 18 | 49 | 33 | Ревью parliament и дополнительная сверка всех предметов ведения 71–72 агентом president. [Модель](Federation.lean) · [Разбор](FEDERATION-JUDICIARY-REVIEW.md) |
-| Глава 4 | 15 | 28 | 33 | Ревью federation, включая назначения, сроки и отрешение. [Модель](President.lean) |
-| Глава 5 | 17 | 50 | 31 | Ревью president, включая иммунитет, запросы, голосования и роспуск. [Модель](Parliament.lean) |
-| Глава 6 | 8 | 25 | 15 | Ревью president, включая основания отмены конкретного акта, вакансии и доверие. [Модель](Government.lean) |
-| Глава 7 | 12 | 31 | 12 | Ревью parliament, включая подсудность, обращения и границы предварительного контроля. [Модель](Judiciary.lean) · [Разбор](FEDERATION-JUDICIARY-REVIEW.md) |
-| Глава 8 | 4 | 9 | 0 | Ревью parliament, включая участие государства и передачу ресурсов. [Модель](Municipal.lean) |
-| Глава 9 | 4 | 5 | 0 | Ревью parliament, включая разные способы изменения Конституции и раздельное голосование палат. [Модель](Amendments.lean) |
-| Раздел второй | — | — | — | Ревью president по всем девяти пунктам, отдельно проверены правопреемство и две разные переходные процедуры. [Модель](Framing.lean) |
+| Глава 3 | 18 | 49 | 33 | Ревью parliament и дополнительная сверка всех предметов ведения 71–72 агентом president. [Модель](constituion-rf/chapter-03/Federation.lean) · [Разбор](FEDERATION-JUDICIARY-REVIEW.md) |
+| Глава 4 | 15 | 28 | 33 | Ревью federation, включая назначения, сроки и отрешение. [Модель](constituion-rf/chapter-04/President.lean) |
+| Глава 5 | 17 | 50 | 31 | Ревью president, включая иммунитет, запросы, голосования и роспуск. [Модель](constituion-rf/chapter-05/Parliament.lean) |
+| Глава 6 | 8 | 25 | 15 | Ревью president, включая основания отмены конкретного акта, вакансии и доверие. [Модель](constituion-rf/chapter-06/Government.lean) |
+| Глава 7 | 12 | 31 | 12 | Ревью parliament, включая подсудность, обращения и границы предварительного контроля. [Модель](constituion-rf/chapter-07/Judiciary.lean) · [Разбор](FEDERATION-JUDICIARY-REVIEW.md) |
+| Глава 8 | 4 | 9 | 0 | Ревью parliament, включая участие государства и передачу ресурсов. [Модель](constituion-rf/chapter-08/Municipal.lean) |
+| Глава 9 | 4 | 5 | 0 | Ревью parliament, включая разные способы изменения Конституции и раздельное голосование палат. [Модель](constituion-rf/chapter-09/Amendments.lean) |
+| Раздел второй | — | — | — | Ревью president по всем девяти пунктам, отдельно проверены правопреемство и две разные переходные процедуры. [Модель](constituion-rf/preamble-and-transition/Framing.lean) |
 
 [Справочный PDF](sources/constitution-ru.pdf) получен с сайта Росздравнадзора 10 декабря 2026 года. Его SHA-256 и хеш [UTF-8 TXT](sources/constitution-ru.txt) зафиксированы в [описании источника](PLAN.md). Аудит заново извлекает текстовый слой всех 55 страниц, проверяет колонтитулы и сопоставляет с TXT последовательность из 15 136 разделённых пробелами элементов, включая числа и отрицания. Для буквальных ссылок в модели используется нумерация этого снимка. Постраничное сличение с изображениями отдельного экземпляра официальной публикации не проводилось. Номера редакционных сносок, сведения о поправках, два примечания издателя и реквизиты принятия остаются в источнике. Для статьи 127 формализован статус исключения. Реестр субъектов по 65.1 передаёт российский текст указанной редакции. [Источник PDF](https://roszdravnadzor.gov.ru/i/upload/images/2025/4/8/1744065923.71837-1-4058907.pdf)
 
@@ -33,7 +33,7 @@
 - **Отсылки между процедурами.** Срок в 14 дней по ст. 105.4 не снимает требование обязательного рассмотрения законов из ст. 106. В ст. 125 разделены жалоба на применённую норму, запрос суда о подлежащей применению норме и предварительная проверка. [КС РФ № 1-П от 23.03.1995](https://www.consultant.ru/document/cons_doc_LAW_6143/ca1820d99f2c758e82d835816b28c0a34417dc33/)
 - **Временная область.** В разделе втором вступление Конституции в силу привязано к официальному опубликованию по результатам голосования. Правопреемство Совета Министров моделируется на день вступления. Сохранение старой процедуры по делам с присяжными и старой процедуры заключения под стражу зависит от разных событий.
 
-Отдельно проверены четыре сочетания норм. Для изменения границы между субъектами (67.3 и 102.1а) полномочие Совета Федерации совместимо с необходимостью согласия обоих субъектов. Для инициативы депутата (104.1 и 134) ответ зависит от вида проекта. При трёх отказах и четырёх вакансиях из девяти учитываемых должностей право по 112.4 совместимо с запретом первого года по основанию 117 в 109.3 при отсутствии прочих препятствий роспуску. Наконец, 64 и 135.1 согласуются в отношении защиты главы 2. В этих сценариях несовместимых требований не установлено. [Межглавные проверки](ParliamentCrossChecks.lean) · [Общая модель](WholeConstitution.lean)
+Отдельно проверены четыре сочетания норм. Для изменения границы между субъектами (67.3 и 102.1а) полномочие Совета Федерации совместимо с необходимостью согласия обоих субъектов. Для инициативы депутата (104.1 и 134) ответ зависит от вида проекта. При трёх отказах и четырёх вакансиях из девяти учитываемых должностей право по 112.4 совместимо с запретом первого года по основанию 117 в 109.3 при отсутствии прочих препятствий роспуску. Наконец, 64 и 135.1 согласуются в отношении защиты главы 2. В этих сценариях несовместимых требований не установлено. [Межглавные проверки](constituion-rf/checks/ParliamentCrossChecks.lean) · [Общая модель](constituion-rf/checks/WholeConstitution.lean)
 
 ## Воспроизведение
 
@@ -53,13 +53,13 @@ for suite in tests/mutate*.py; do python3 "$suite" || exit 1; done
 
 ## Хеши новых модулей
 
-- [Framing.lean](Framing.lean) — `43ccb6c50a5f513fecfcc905656b9fb21877e9b7297e334cf20e3e9129d7c191`
-- [Federation.lean](Federation.lean) — `f005670b55201e1e11e7ca6ccde6212e52b358e52edff057108de8bbce34ddcb`
-- [President.lean](President.lean) — `69c794c0d180ff79aab646e1283c8bd2c42071d9e33510c97f9f3351fe20e4a2`
-- [Parliament.lean](Parliament.lean) — `e5b52ea841886966497ed9cb037c439276c87c2f13632265692e3329e8bf89c8`
-- [Government.lean](Government.lean) — `8bb3992d6df274bef537f1d959657b1604a28e00d556ebf29f8a9e859a06445e`
-- [Judiciary.lean](Judiciary.lean) — `e52a0a6ccbc0a2e9b96302aebac666362747b52bad40b7d0dc619a80e2a46d79`
-- [Municipal.lean](Municipal.lean) — `e1f323d6e9d1c5998304a0434608ea7186a43df1cc3b9d53c79c703d0b73f30e`
-- [Amendments.lean](Amendments.lean) — `0d96e8793c1cb19ae7fc10790e774bf89547672672bd0569f44fc0d4e1d589ff`
-- [ParliamentCrossChecks.lean](ParliamentCrossChecks.lean) — `b41ab0444b0b30a94194c771f0c0a065daf64cae0d9826ba714e4f3227ea4cfd`
-- [WholeConstitution.lean](WholeConstitution.lean) — `c50a7564bcbb601d43d0a9a63700fb8f3a0bce59c161aa98b50008a306b0b249`
+- [Framing.lean](constituion-rf/preamble-and-transition/Framing.lean) — `43ccb6c50a5f513fecfcc905656b9fb21877e9b7297e334cf20e3e9129d7c191`
+- [Federation.lean](constituion-rf/chapter-03/Federation.lean) — `f005670b55201e1e11e7ca6ccde6212e52b358e52edff057108de8bbce34ddcb`
+- [President.lean](constituion-rf/chapter-04/President.lean) — `69c794c0d180ff79aab646e1283c8bd2c42071d9e33510c97f9f3351fe20e4a2`
+- [Parliament.lean](constituion-rf/chapter-05/Parliament.lean) — `e5b52ea841886966497ed9cb037c439276c87c2f13632265692e3329e8bf89c8`
+- [Government.lean](constituion-rf/chapter-06/Government.lean) — `8bb3992d6df274bef537f1d959657b1604a28e00d556ebf29f8a9e859a06445e`
+- [Judiciary.lean](constituion-rf/chapter-07/Judiciary.lean) — `e52a0a6ccbc0a2e9b96302aebac666362747b52bad40b7d0dc619a80e2a46d79`
+- [Municipal.lean](constituion-rf/chapter-08/Municipal.lean) — `e1f323d6e9d1c5998304a0434608ea7186a43df1cc3b9d53c79c703d0b73f30e`
+- [Amendments.lean](constituion-rf/chapter-09/Amendments.lean) — `0d96e8793c1cb19ae7fc10790e774bf89547672672bd0569f44fc0d4e1d589ff`
+- [ParliamentCrossChecks.lean](constituion-rf/checks/ParliamentCrossChecks.lean) — `b41ab0444b0b30a94194c771f0c0a065daf64cae0d9826ba714e4f3227ea4cfd`
+- [WholeConstitution.lean](constituion-rf/checks/WholeConstitution.lean) — `c50a7564bcbb601d43d0a9a63700fb8f3a0bce59c161aa98b50008a306b0b249`

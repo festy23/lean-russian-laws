@@ -1,12 +1,13 @@
 """Mutation tests for the publication rules in article 15(3)."""
 import argparse
 from pathlib import Path
+from model_paths import model_path
 import re
 import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL = ROOT / "Constitution.lean"
+MODEL = model_path("Constitution")
 MUTATIONS = [
     ("отключить обязанность публикации",
      "def mustPublishOfficially (a : Act) : Bool := a.isLaw",
